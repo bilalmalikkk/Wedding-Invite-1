@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101614">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Wedding invitation for Engr. Yousaf Malik, son of Professor Malik Iqbal, and Arooj Ramzan, daughter of Dr. Ramzan. Barat on Sunday 17 January 2027 at 1:00 in Shujabad. Walima on Thursday 21 January 2027 at 1:00 at Shan-e-Multan Event Complex, Multan.">
-  <title>Yousaf &amp; Arooj — Wedding Invitation</title>
+  <meta name="description" content="Wedding invitation for Engr. Yousaf Malik, son of Professor Malik Iqbal, and Urooj Fatima, daughter of Dr. Ramzan. Barat on Sunday 17 January 2027 at 1:00 in Shujabad. Walima on Thursday 21 January 2027 at 1:00 at Shan-e-Multan Event Complex, Multan.">
+  <title>Yousaf &amp; Urooj Fatima — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Nastaliq+Urdu:wght@500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
@@ -207,6 +207,17 @@
     }
     .lobby.is-opening .envelope.is-open {
       width: min(300px, 78%);
+      max-width: 300px;
+    }
+
+    html[data-invite="barat"] [data-event="walima"],
+    html[data-invite="walima"] [data-event="barat"] {
+      display: none !important;
+    }
+
+    html[data-invite="barat"] .envelope,
+    html[data-invite="walima"] .envelope {
+      width: min(300px, 86%);
       max-width: 300px;
     }
 
@@ -802,7 +813,7 @@
       cursor: pointer;
     }
 
-    .lang button[data-lang="skr"] {
+    .lang button[data-lang="ur"] {
       font-family: "Noto Nastaliq Urdu", serif;
       font-size: 16px;
       letter-spacing: 0;
@@ -822,120 +833,122 @@
       outline-offset: 3px;
     }
 
-    html.is-skr h1,
-    html.is-skr .eyebrow,
-    html.is-skr .hint,
-    html.is-skr .cover-when,
-    html.is-skr .cap-en,
-    html.is-skr .cap-meta,
-    html.is-skr .env-letter-kicker,
-    html.is-skr .env-letter-names,
-    html.is-skr .rail-title,
-    html.is-skr .rail-meta,
-    html.is-skr .rail-close,
-    html.is-skr .rail-print,
-    html.is-skr .card-links a,
-    html.is-skr .paper,
-    html.is-skr .kicker,
-    html.is-skr .kicker-sub,
-    html.is-skr .hosts,
-    html.is-skr .request,
-    html.is-skr .rank,
-    html.is-skr .who-name,
-    html.is-skr .kin,
-    html.is-skr .verse,
-    html.is-skr .dow,
-    html.is-skr .month,
-    html.is-skr .time,
-    html.is-skr .venue-name,
-    html.is-skr .venue-address,
-    html.is-skr .rsvp {
+    html.is-ur h1,
+    html.is-ur .eyebrow,
+    html.is-ur .hint,
+    html.is-ur .cover-when,
+    html.is-ur .cap-en,
+    html.is-ur .cap-meta,
+    html.is-ur .env-letter-kicker,
+    html.is-ur .env-letter-names,
+    html.is-ur .rail-title,
+    html.is-ur .rail-meta,
+    html.is-ur .rail-close,
+    html.is-ur .rail-print,
+    html.is-ur .card-links a,
+    html.is-ur .paper,
+    html.is-ur .kicker,
+    html.is-ur .kicker-sub,
+    html.is-ur .hosts,
+    html.is-ur .request,
+    html.is-ur .rank,
+    html.is-ur .who-name,
+    html.is-ur .kin,
+    html.is-ur .verse,
+    html.is-ur .dow,
+    html.is-ur .month,
+    html.is-ur .time,
+    html.is-ur .venue-name,
+    html.is-ur .venue-address,
+    html.is-ur .rsvp {
       font-family: "Noto Nastaliq Urdu", serif;
       letter-spacing: 0;
       text-transform: none;
     }
 
-    html.is-skr h1 {
+    html.is-ur h1 {
       font-size: clamp(40px, 8vw, 64px);
       line-height: 1.45;
       font-weight: 500;
     }
 
-    html.is-skr .lobby { gap: 10px; padding-top: 74px; }
+    html.is-ur .lobby { gap: 10px; padding-top: 74px; }
 
-    html.is-skr .eyebrow,
-    html.is-skr .hint,
-    html.is-skr .cover-when {
+    html.is-ur .eyebrow,
+    html.is-ur .hint,
+    html.is-ur .cover-when {
       font-size: 18px;
       line-height: 1.55;
     }
 
-    html.is-skr .cap-en,
-    html.is-skr .cap-meta {
+    html.is-ur .cap-en,
+    html.is-ur .cap-meta {
       font-size: 16px;
       line-height: 1.7;
     }
 
-    html.is-skr .who-name {
+    html.is-ur .who-ur { display: none; }
+
+    html.is-ur .who-name {
       font-size: clamp(28px, 4.4vw, 36px);
       line-height: 1.85;
     }
 
-    html.is-skr .kin,
-    html.is-skr .kicker-sub,
-    html.is-skr .request,
-    html.is-skr .venue-address,
-    html.is-skr .hosts {
+    html.is-ur .kin,
+    html.is-ur .kicker-sub,
+    html.is-ur .request,
+    html.is-ur .venue-address,
+    html.is-ur .hosts {
       font-size: 17px;
       line-height: 1.9;
     }
 
-    html.is-skr .request { max-width: none; }
+    html.is-ur .request { max-width: none; }
 
-    html.is-skr .venue-name,
-    html.is-skr .verse {
+    html.is-ur .venue-name,
+    html.is-ur .verse {
       font-size: 22px;
       line-height: 2;
     }
 
-    html.is-skr .verse { max-width: 16em; }
+    html.is-ur .verse { max-width: 16em; }
 
-    html.is-skr .kicker,
-    html.is-skr .time,
-    html.is-skr .dow,
-    html.is-skr .rsvp,
-    html.is-skr .month,
-    html.is-skr .rank {
+    html.is-ur .kicker,
+    html.is-ur .time,
+    html.is-ur .dow,
+    html.is-ur .rsvp,
+    html.is-ur .month,
+    html.is-ur .rank {
       font-size: 16px;
       line-height: 1.9;
     }
 
-    html.is-skr .kicker [data-i18n]:empty { display: none; }
+    html.is-ur .kicker [data-i18n]:empty { display: none; }
 
-    html.is-skr .crest,
-    html.is-skr .seal,
-    html.is-skr .num { direction: ltr; }
+    html.is-ur .crest,
+    html.is-ur .seal,
+    html.is-ur .num { direction: ltr; }
 
-    html.is-skr .rail { gap: 6px 14px; }
-    html.is-skr .rail-kicker { display: none; }
-    html.is-skr .rail-item { padding: 2px 8px; }
+    html.is-ur .rail { gap: 6px 14px; }
+    html.is-ur .rail-kicker { display: none; }
+    html.is-ur .rail-item { padding: 2px 8px; }
 
-    html.is-skr .rail-title {
+    html.is-ur .rail-title {
       font-size: 20px;
       line-height: 1.6;
     }
 
-    html.is-skr .rail-close,
-    html.is-skr .rail-print,
-    html.is-skr .card-links a,
-    html.is-skr .rail-meta {
+    html.is-ur .rail-close,
+    html.is-ur .rail-print,
+    html.is-ur .card-links a,
+    html.is-ur .rail-meta {
       font-size: 16px;
       line-height: 1.6;
     }
 
-    html.is-skr .reading { padding-top: 92px; }
+    html.is-ur .reading { padding-top: 92px; }
 
-    html.is-skr .num {
+    html.is-ur .num {
       font-family: "Cormorant Garamond", Palatino, Georgia, serif;
       letter-spacing: 0;
       line-height: 0.8;
@@ -1014,20 +1027,32 @@
       .card + .card { margin-top: 28px; }
     </style>
   </noscript>
+  <script>
+    (function () {
+      function hasCode(code) {
+        var hay = (location.pathname + location.search + location.hash).toLowerCase();
+        return new RegExp("(?:^|[?&#/=])" + code + "(?:[=&#/]|$)").test(hay);
+      }
+      var bar = hasCode("barat") || hasCode("bar");
+      var wal = hasCode("walima") || hasCode("wal");
+      if (bar && !wal) document.documentElement.dataset.invite = "barat";
+      else if (wal && !bar) document.documentElement.dataset.invite = "walima";
+    })();
+  </script>
 </head>
 <body>
   <div class="frame" aria-hidden="true"></div>
   <div class="lang" role="group" aria-label="Language">
     <button type="button" data-lang="en" aria-pressed="true">English</button>
-    <button type="button" data-lang="skr" aria-pressed="false">سرائیکی</button>
+    <button type="button" data-lang="ur" aria-pressed="false">اردو</button>
   </div>
   <p class="sr" id="status" aria-live="polite"></p>
   <main>
     <section class="lobby" id="lobby">
       <header class="intro">
         <p class="eyebrow" data-i18n="eyebrow">You are invited</p>
-        <h1 data-i18n-html="hero">Yousaf <em>&amp;</em> Arooj</h1>
-        <p class="cover-ur" lang="ur" dir="rtl" data-i18n="coverUr">یوسف ملک اور عروج رمضان</p>
+        <h1 data-i18n-html="hero">Yousaf <em>&amp;</em> Urooj&nbsp;Fatima</h1>
+        <p class="cover-ur" lang="ur" dir="rtl" data-i18n="coverUr">یوسف ملک اور عروج فاطمہ</p>
         <p class="cover-when" data-i18n="coverWhen">January 2027</p>
         <p class="hint" data-i18n="hint">Open a seal</p>
       </header>
@@ -1037,7 +1062,7 @@
             <span class="env-back"></span>
             <span class="env-letter">
               <span class="env-letter-kicker" data-i18n="letterBarat">The Barat</span>
-              <span class="env-letter-names" data-i18n-html="letterNames">Yousaf <i>&amp;</i> Arooj</span>
+              <span class="env-letter-names" data-i18n-html="letterNames">Yousaf <i>&amp;</i> Urooj Fatima</span>
             </span>
             <span class="fold fold-left"></span>
             <span class="fold fold-right"></span>
@@ -1046,7 +1071,7 @@
               <span class="flap-inner">
                 <span class="flap-front"></span>
                 <span class="flap-back"></span>
-                <span class="seal"><span class="seal-disc">Y &amp; A</span></span>
+                <span class="seal"><span class="seal-disc">Y &amp; U</span></span>
               </span>
             </span>
           </span>
@@ -1061,7 +1086,7 @@
             <span class="env-back"></span>
             <span class="env-letter">
               <span class="env-letter-kicker" data-i18n="letterWalima">The Walima</span>
-              <span class="env-letter-names" data-i18n-html="letterNames">Yousaf <i>&amp;</i> Arooj</span>
+              <span class="env-letter-names" data-i18n-html="letterNames">Yousaf <i>&amp;</i> Urooj Fatima</span>
             </span>
             <span class="fold fold-left"></span>
             <span class="fold fold-right"></span>
@@ -1070,7 +1095,7 @@
               <span class="flap-inner">
                 <span class="flap-front"></span>
                 <span class="flap-back"></span>
-                <span class="seal"><span class="seal-disc">Y &amp; A</span></span>
+                <span class="seal"><span class="seal-disc">Y &amp; U</span></span>
               </span>
             </span>
           </span>
@@ -1104,7 +1129,7 @@
           <div class="paper-wrap">
             <span class="paper-back" aria-hidden="true"></span>
             <div class="paper">
-              <div class="crest" aria-hidden="true"><span>Y</span><i>&amp;</i><span>A</span></div>
+              <div class="crest" aria-hidden="true"><span>Y</span><i>&amp;</i><span>U</span></div>
               <p class="bism" lang="ur" dir="rtl">بسم الله الرحمن الرحيم</p>
               <p class="kicker"><span class="kicker-ur" lang="ur" dir="rtl">بارات</span><span data-i18n="kickerBarat">The Barat</span></p>
               <p class="kicker-sub" data-i18n="subBarat">Groom’s procession</p>
@@ -1119,8 +1144,8 @@
               <div class="couple">
                 <p class="who"><span class="rank" data-i18n="rank">Engr.</span><span class="who-name" data-i18n="nameYousaf">Yousaf Malik</span><span class="kin" data-i18n="kinYousaf">son of Professor Malik Iqbal</span></p>
                 <p class="amp"><span class="sr" data-i18n="andWord">and</span><span aria-hidden="true">&amp;</span></p>
-                <p class="who"><span class="who-name" data-i18n="nameArooj">Arooj Ramzan</span><span class="kin" data-i18n="kinArooj">daughter of Dr. Ramzan</span></p>
-                <p class="who-ur" lang="ur" dir="rtl" data-i18n="coupleUr">یوسف ملک اور عروج رمضان</p>
+                <p class="who"><span class="who-name" data-i18n="nameUrooj">Urooj Fatima</span><span class="kin" data-i18n="kinUrooj">daughter of Dr. Ramzan</span></p>
+                <p class="who-ur" lang="ur" dir="rtl" data-i18n="coupleUr">یوسف ملک اور عروج فاطمہ</p>
               </div>
               <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
               <div class="when">
@@ -1139,7 +1164,7 @@
           </div>
           <p class="card-links">
             <a href="https://www.google.com/maps/search/?api=1&amp;query=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="mapShujabad">Map of Shujabad</a>
-            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%94%20Yousaf%20%26%20Arooj&amp;dates=20270117T130000/20270117T170000&amp;ctz=Asia%2FKarachi&amp;details=Barat%20of%20Engr.%20Yousaf%20Malik%20and%20Arooj%20Ramzan.%20Sunday%2017%20January%202027%20at%201%3A00%20in%20the%20afternoon.%20Hall%20in%20Shujabad%20to%20be%20confirmed.%20RSVP%200300%206326697&amp;location=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270117T130000/20270117T170000&amp;ctz=Asia%2FKarachi&amp;details=Barat%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Sunday%2017%20January%202027%20at%201%3A00%20in%20the%20afternoon.%20Hall%20in%20Shujabad%20to%20be%20confirmed.%20RSVP%200300%206326697&amp;location=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
           </p>
         </article>
 
@@ -1147,7 +1172,7 @@
           <div class="paper-wrap">
             <span class="paper-back" aria-hidden="true"></span>
             <div class="paper">
-              <div class="crest" aria-hidden="true"><span>Y</span><i>&amp;</i><span>A</span></div>
+              <div class="crest" aria-hidden="true"><span>Y</span><i>&amp;</i><span>U</span></div>
               <p class="bism" lang="ur" dir="rtl">بسم الله الرحمن الرحيم</p>
               <p class="kicker"><span class="kicker-ur" lang="ur" dir="rtl">ولیمہ</span><span data-i18n="kickerWalima">The Walima</span></p>
               <p class="kicker-sub" data-i18n="subWalima">Wedding reception</p>
@@ -1162,8 +1187,8 @@
               <div class="couple">
                 <p class="who"><span class="rank" data-i18n="rank">Engr.</span><span class="who-name" data-i18n="nameYousaf">Yousaf Malik</span><span class="kin" data-i18n="kinYousaf">son of Professor Malik Iqbal</span></p>
                 <p class="amp"><span class="sr" data-i18n="andWord">and</span><span aria-hidden="true">&amp;</span></p>
-                <p class="who"><span class="who-name" data-i18n="nameArooj">Arooj Ramzan</span><span class="kin" data-i18n="kinArooj">daughter of Dr. Ramzan</span></p>
-                <p class="who-ur" lang="ur" dir="rtl" data-i18n="coupleUr">یوسف ملک اور عروج رمضان</p>
+                <p class="who"><span class="who-name" data-i18n="nameUrooj">Urooj Fatima</span><span class="kin" data-i18n="kinUrooj">daughter of Dr. Ramzan</span></p>
+                <p class="who-ur" lang="ur" dir="rtl" data-i18n="coupleUr">یوسف ملک اور عروج فاطمہ</p>
               </div>
               <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
               <div class="when">
@@ -1186,7 +1211,7 @@
           </div>
           <p class="card-links">
             <a href="https://www.google.com/maps/search/?api=1&amp;query=Shan-e-Multan%20Event%20Complex%20Nawabpur%20Road%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="mapVenue">Map of the venue</a>
-            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Walima%20%E2%80%94%20Yousaf%20%26%20Arooj&amp;dates=20270121T130000/20270121T170000&amp;ctz=Asia%2FKarachi&amp;details=Walima%20of%20Engr.%20Yousaf%20Malik%20and%20Arooj%20Ramzan.%20Thursday%2021%20January%202027%20at%201%3A00%20in%20the%20afternoon.%20RSVP%200300%206326697&amp;location=Shan-e-Multan%20Event%20Complex%2C%20Nawabpur%20Road%2C%20near%20Faiz-e-Aam%20Nursery%2C%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Walima%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270121T130000/20270121T170000&amp;ctz=Asia%2FKarachi&amp;details=Walima%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Thursday%2021%20January%202027%20at%201%3A00%20in%20the%20afternoon.%20RSVP%200300%206326697&amp;location=Shan-e-Multan%20Event%20Complex%2C%20Nawabpur%20Road%2C%20near%20Faiz-e-Aam%20Nursery%2C%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
           </p>
         </article>
       </div>
@@ -1204,13 +1229,13 @@
       var copy = {
         en: {
           eyebrow: "You are invited",
-          hero: "Yousaf <em>&amp;</em> Arooj",
-          coverUr: "یوسف ملک اور عروج رمضان",
+          hero: "Yousaf <em>&amp;</em> Urooj&nbsp;Fatima",
+          coverUr: "یوسف ملک اور عروج فاطمہ",
           coverWhen: "January 2027",
           hint: "Open a seal",
           letterBarat: "The Barat",
           letterWalima: "The Walima",
-          letterNames: "Yousaf <i>&amp;</i> Arooj",
+          letterNames: "Yousaf <i>&amp;</i> Urooj Fatima",
           capBarat: "The Barat",
           capWalima: "The Walima",
           metaBarat: "Sunday · 17 January · Shujabad",
@@ -1234,9 +1259,9 @@
           nameYousaf: "Yousaf Malik",
           kinYousaf: "son of Professor Malik Iqbal",
           andWord: "and",
-          nameArooj: "Arooj Ramzan",
-          kinArooj: "daughter of Dr. Ramzan",
-          coupleUr: "یوسف ملک اور عروج رمضان",
+          nameUrooj: "Urooj Fatima",
+          kinUrooj: "daughter of Dr. Ramzan",
+          coupleUr: "یوسف ملک اور عروج فاطمہ",
           dowSun: "Sunday",
           dowThu: "Thursday",
           monthJan: "January 2027",
@@ -1250,67 +1275,67 @@
           mapShujabad: "Map of Shujabad",
           mapVenue: "Map of the venue",
           calendar: "Add to calendar",
-          titleHome: "Yousaf & Arooj — Wedding Invitation",
-          titleBarat: "The Barat — Yousaf & Arooj",
-          titleWalima: "The Walima — Yousaf & Arooj",
+          titleHome: "Yousaf & Urooj Fatima — Wedding Invitation",
+          titleBarat: "The Barat — Yousaf & Urooj Fatima",
+          titleWalima: "The Walima — Yousaf & Urooj Fatima",
           openBarat: "The Barat invitation is open.",
           openWalima: "The Walima invitation is open.",
           closed: "Both invitations are closed."
         },
-        skr: {
-          eyebrow: "تُہاکوں سَݙا ہے",
-          hero: "یوسف <em>تے</em> عروج",
-          coverUr: "یوسف ملک تے عروج رمضان",
-          coverWhen: "جنوری ٢٠٢٧",
-          hint: "مُہر کھولو",
+        ur: {
+          eyebrow: "آپ کو دعوت ہے",
+          hero: "یوسف <em>اور</em> عروج فاطمہ",
+          coverUr: "یوسف ملک اور عروج فاطمہ",
+          coverWhen: "جنوری 2027",
+          hint: "مہر کھولیں",
           letterBarat: "بارات",
           letterWalima: "ولیمہ",
-          letterNames: "یوسف <i>تے</i> عروج",
-          capBarat: "گھوٹ دی بارات",
-          capWalima: "شادی دا ولیمہ",
-          metaBarat: "اتوار · ١٧ جنوری · شجاع آباد",
-          metaWalima: "جمعرات · ٢١ جنوری · ملتان",
-          ariaBarat: "بارات دا سَݙا کھولو، اتوار ١٧ جنوری، شجاع آباد",
-          ariaWalima: "ولیمے دا سَݙا کھولو، جمعرات ٢١ جنوری، شانِ ملتان",
-          close: "واپس",
+          letterNames: "یوسف <i>اور</i> عروج فاطمہ",
+          capBarat: "دولہے کی بارات",
+          capWalima: "شادی کا ولیمہ",
+          metaBarat: "اتوار · 17 جنوری · شجاع آباد",
+          metaWalima: "جمعرات · 21 جنوری · ملتان",
+          ariaBarat: "بارات کا دعوت نامہ کھولیں، اتوار 17 جنوری، شجاع آباد",
+          ariaWalima: "ولیمہ کا دعوت نامہ کھولیں، جمعرات 21 جنوری، شانِ ملتان",
+          close: "بند کریں",
           railBarat: "بارات",
           railWalima: "ولیمہ",
-          railBaratMeta: "١٧ جنوری · شجاع آباد",
-          railWalimaMeta: "٢١ جنوری · ملتان",
-          print: "چھاپو",
+          railBaratMeta: "17 جنوری · شجاع آباد",
+          railWalimaMeta: "21 جنوری · ملتان",
+          print: "پرنٹ",
           kickerBarat: "",
           kickerWalima: "",
-          subBarat: "گھوٹ دی بارات",
-          subWalima: "شادی دا ولیمہ",
-          hosts: "پروفیسر ملک اقبال<br><em>دے نال</em><br>ڈاکٹر یونس ملک<br>انجینئر بلال ملک",
-          requestBarat: "ایں بارات تے تُہاݙے آوݨ دی درخواست ہے",
-          requestWalima: "ایں ولیمے تے تُہاݙے آوݨ دی درخواست ہے",
+          subBarat: "دولہے کی بارات",
+          subWalima: "شادی کا ولیمہ",
+          hosts: "پروفیسر ملک اقبال<br><em>کے ہمراہ</em><br>ڈاکٹر یونس ملک<br>انجینئر بلال ملک",
+          requestBarat: "بارات کی تقریب پر آپ کی تشریف آوری کی درخواست ہے",
+          requestWalima: "ولیمہ کی تقریب پر آپ کی تشریف آوری کی درخواست ہے",
           rank: "انجینئر",
           nameYousaf: "یوسف ملک",
-          kinYousaf: "پروفیسر ملک اقبال دے پُتر",
-          andWord: "تے",
-          nameArooj: "عروج رمضان",
-          kinArooj: "ڈاکٹر رمضان دی دھی",
-          coupleUr: "یوسف ملک تے عروج رمضان",
+          kinYousaf: "پروفیسر ملک اقبال کے صاحبزادے",
+          andWord: "اور",
+          nameUrooj: "عروج فاطمہ",
+          kinUrooj: "ڈاکٹر رمضان کی صاحبزادی",
+          coupleUr: "یوسف ملک اور عروج فاطمہ",
           dowSun: "اتوار",
           dowThu: "جمعرات",
-          monthJan: "جنوری ٢٠٢٧",
-          time: "١ وَڄے ݙوپہر",
+          monthJan: "جنوری 2027",
+          time: "دوپہر ایک بجے",
           venueShujabad: "شجاع آباد",
-          hall: "ہال اَڄے طے کائنی",
+          hall: "ہال کا اعلان بعد میں",
           venueWalima: "شانِ ملتان<br>ایونٹ کمپلیکس",
-          addressWalima: "نواب پور روڈ<br>فیضِ عام نرسری دے نیڑے<br>ملتان",
-          verse: "ݙو دِلاں دا ہِک وَعدہ<br>جیوݨ دا مُنڈھ ٻدھیا<br>رحمت دے سائے وچ<br>ݙوہیں ہِک تھی ڳئے",
-          rsvp: "جواب ݙیوو <a dir=\"ltr\" href=\"tel:+923006326697\">0300 6326697</a>",
-          mapShujabad: "شجاع آباد دا نقشہ",
-          mapVenue: "جاء دا نقشہ",
-          calendar: "کیلنڈر وچ پاؤ",
-          titleHome: "یوسف تے عروج — شادی دا سَݙا",
-          titleBarat: "بارات — یوسف تے عروج",
-          titleWalima: "ولیمہ — یوسف تے عروج",
-          openBarat: "بارات دا سَݙا کھُل ڳیا۔",
-          openWalima: "ولیمے دا سَݙا کھُل ڳیا۔",
-          closed: "ݙونہیں سَݙے بند تھی ڳئے۔"
+          addressWalima: "نواب پور روڈ<br>فیضِ عام نرسری کے قریب<br>ملتان",
+          verse: "دو دل، ایک وعدہ<br>زندگی کا آغاز<br>رحمت کی پناہ میں<br>دونوں یکجا",
+          rsvp: "جواب دیں <a dir=\"ltr\" href=\"tel:+923006326697\">0300 6326697</a>",
+          mapShujabad: "شجاع آباد کا نقشہ",
+          mapVenue: "مقام کا نقشہ",
+          calendar: "کیلنڈر میں شامل کریں",
+          titleHome: "یوسف اور عروج فاطمہ — شادی کا دعوت نامہ",
+          titleBarat: "بارات — یوسف اور عروج فاطمہ",
+          titleWalima: "ولیمہ — یوسف اور عروج فاطمہ",
+          openBarat: "بارات کا دعوت نامہ کھل گیا۔",
+          openWalima: "ولیمہ کا دعوت نامہ کھل گیا۔",
+          closed: "دونوں دعوت نامے بند ہو گئے۔"
         }
       };
 
@@ -1321,9 +1346,10 @@
       function applyLang(lang) {
         currentLang = copy[lang] ? lang : "en";
         var pack = copy[currentLang];
-        document.documentElement.lang = currentLang === "skr" ? "skr" : "en";
-        document.documentElement.dir = currentLang === "skr" ? "rtl" : "ltr";
-        document.documentElement.classList.toggle("is-skr", currentLang === "skr");
+        var rtl = currentLang === "ur";
+        document.documentElement.lang = rtl ? "ur" : "en";
+        document.documentElement.dir = rtl ? "rtl" : "ltr";
+        document.documentElement.classList.toggle("is-ur", rtl);
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
           var key = el.getAttribute("data-i18n");
           if (pack[key] != null) el.textContent = pack[key];
@@ -1434,9 +1460,12 @@
       document.getElementById("backBtn").addEventListener("click", closeInvite);
 
       document.getElementById("printBtn").addEventListener("click", function () {
+        var scope = document.documentElement.dataset.invite || "both";
         var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
         var hidden = cards.map(function (card) { return card.hidden; });
-        cards.forEach(function (card) { card.hidden = false; });
+        cards.forEach(function (card) {
+          if (scope === "both" || card.dataset.event === scope) card.hidden = false;
+        });
         window.addEventListener("afterprint", function restore() {
           cards.forEach(function (card, index) { card.hidden = hidden[index]; });
           window.removeEventListener("afterprint", restore);
@@ -1450,13 +1479,20 @@
         });
       });
 
-      var savedLang = "en";
-      try { savedLang = localStorage.getItem("invite-lang") || "en"; } catch (err) {}
-      applyLang(savedLang);
+      var inviteFor = document.documentElement.dataset.invite || "both";
+      if (inviteFor !== "both") {
+        document.querySelectorAll("[data-event]").forEach(function (el) {
+          if (el.dataset.event !== inviteFor) el.hidden = true;
+        });
+        active = inviteFor;
+      }
+
+      applyLang("en");
 
       document.addEventListener("keydown", function (event) {
         if (event.key === "Escape") closeInvite();
         if (reading.hidden || busy) return;
+        if ((document.documentElement.dataset.invite || "both") !== "both") return;
         if (event.key === "ArrowRight" && active === "barat") showCard("walima");
         if (event.key === "ArrowLeft" && active === "walima") showCard("barat");
       });

@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/bar", "destination": "/index.html" },
+    { "source": "/bar/", "destination": "/index.html" },
+    { "source": "/barat", "destination": "/index.html" },
+    { "source": "/barat/", "destination": "/index.html" },
+    { "source": "/wal", "destination": "/index.html" },
+    { "source": "/wal/", "destination": "/index.html" },
+    { "source": "/walima", "destination": "/index.html" },
+    { "source": "/walima/", "destination": "/index.html" }
+  ]
+}
