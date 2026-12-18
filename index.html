@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101614">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Wedding invitation for Engr. Yousaf Malik, son of Professor Malik Iqbal, and Urooj Fatima, daughter of Dr. Ramzan. Barat on Sunday 17 January 2027 in Shujabad: Sehra bandi at 1:00 pm, departure at 2:00 pm. Walima lunch on Thursday 21 January 2027 at 2:00 pm at Shan-e-Multan Event Complex, Multan.">
+  <meta name="description" content="Wedding invitation for Engr. Yousaf Malik, son of Professor Malik Iqbal, and Urooj Fatima, daughter of Dr. Ramzan. Barat on Sunday 17 January 2027 in Shujabad: Sehra bandi at 1:00 pm, departure at 2:00 pm from House No. 48, Al Raheem Villas, Nawabpur Road, Multan. Walima lunch on Thursday 21 January 2027 at 2:00 pm at Shan-e-Multan Event Complex, Multan.">
   <title>Yousaf &amp; Urooj Fatima — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -741,6 +741,16 @@
       letter-spacing: 0.16em;
       color: #7a6140;
     }
+    .schedule .from {
+      display: block;
+      margin-top: 4px;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      text-transform: none;
+      line-height: 1.5;
+      color: #6f675e;
+    }
 
     .place { margin-top: 12px; text-align: center; }
     .venue-name {
@@ -859,6 +869,7 @@
     html.is-ur .month,
     html.is-ur .schedule,
     html.is-ur .schedule em,
+    html.is-ur .schedule .from,
     html.is-ur .venue-name,
     html.is-ur .venue-address {
       font-family: "Noto Nastaliq Urdu", serif;
@@ -916,6 +927,7 @@
     html.is-ur .kicker,
     html.is-ur .schedule,
     html.is-ur .schedule em,
+    html.is-ur .schedule .from,
     html.is-ur .dow,
     html.is-ur .month,
     html.is-ur .rank {
@@ -1152,18 +1164,14 @@
                 <p class="dow" data-i18n="dowSun">Sunday</p>
                 <p class="num">17</p>
                 <p class="month" data-i18n="monthJan">January 2027</p>
-                <div class="schedule" data-i18n-html="scheduleBarat"><p><em>Sehra bandi</em> 1:00 pm</p><p><em>Departure of the Barat</em> 2:00 pm</p></div>
-              </div>
-              <div class="place">
-                <p class="venue-name" data-i18n="venueShujabad">Shujabad</p>
-                <p class="venue-address" data-i18n="hall">Hall to be confirmed</p>
+                <div class="schedule" data-i18n-html="scheduleBarat"><p><em>Sehra bandi</em> 1:00 pm</p><p><em>Departure of the Barat</em> 2:00 pm<span class="from">House No. 48, Al Raheem Villas<br>Nawabpur Road, Multan</span></p></div>
               </div>
               <p class="verse" data-i18n-html="verse">Two hearts, one vow,<br>a life begun.<br>Kept in mercy,<br>held as one.</p>
             </div>
           </div>
           <p class="card-links">
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="mapShujabad">Map of Shujabad</a>
-            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270117T130000/20270117T140000&amp;ctz=Asia%2FKarachi&amp;details=Barat%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Sunday%2017%20January%202027.%20Sehra%20bandi%20at%201%3A00%20pm.%20Departure%20of%20the%20Barat%20at%202%3A00%20pm.%20Hall%20in%20Shujabad%20to%20be%20confirmed.&amp;location=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=House%20No.%2048%20Al%20Raheem%20Villas%20Nawabpur%20Road%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="mapDepart">Map of the departure</a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270117T130000/20270117T140000&amp;ctz=Asia%2FKarachi&amp;details=Barat%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Sunday%2017%20January%202027.%20Sehra%20bandi%20at%201%3A00%20pm.%20Departure%20of%20the%20Barat%20at%202%3A00%20pm%20from%20House%20No.%2048%2C%20Al%20Raheem%20Villas%2C%20Nawabpur%20Road%2C%20Multan.&amp;location=House%20No.%2048%2C%20Al%20Raheem%20Villas%2C%20Nawabpur%20Road%2C%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
           </p>
         </article>
 
@@ -1263,14 +1271,12 @@
           dowSun: "Sunday",
           dowThu: "Thursday",
           monthJan: "January 2027",
-          scheduleBarat: "<p><em>Sehra bandi</em> 1:00 pm</p><p><em>Departure of the Barat</em> 2:00 pm</p>",
+          scheduleBarat: "<p><em>Sehra bandi</em> 1:00 pm</p><p><em>Departure of the Barat</em> 2:00 pm<span class=\"from\">House No. 48, Al Raheem Villas<br>Nawabpur Road, Multan</span></p>",
           scheduleWalima: "<p><em>Lunch</em> 2:00 pm</p>",
-          venueShujabad: "Shujabad",
-          hall: "Hall to be confirmed",
           venueWalima: "Shan-e-Multan<br>Event Complex",
           addressWalima: "Nawabpur Road<br>Near Faiz-e-Aam Nursery<br>Multan",
           verse: "Two hearts, one vow,<br>a life begun.<br>Kept in mercy,<br>held as one.",
-          mapShujabad: "Map of Shujabad",
+          mapDepart: "Map of the departure",
           mapVenue: "Map of the venue",
           calendar: "Add to calendar",
           titleHome: "Yousaf & Urooj Fatima — Wedding Invitation",
@@ -1318,14 +1324,12 @@
           dowSun: "اتوار",
           dowThu: "جمعرات",
           monthJan: "جنوری 2027",
-          scheduleBarat: "<p><em>سہرا بندی</em> دوپہر ایک بجے</p><p><em>بارات کی روانگی</em> دوپہر دو بجے</p>",
+          scheduleBarat: "<p><em>سہرا بندی</em> دوپہر ایک بجے</p><p><em>بارات کی روانگی</em> دوپہر دو بجے<span class=\"from\">مکان نمبر 48، الرحیم ولاز<br>نواب پور روڈ، ملتان</span></p>",
           scheduleWalima: "<p><em>لنچ</em> دوپہر دو بجے</p>",
-          venueShujabad: "شجاع آباد",
-          hall: "ہال کا اعلان بعد میں",
           venueWalima: "شانِ ملتان<br>ایونٹ کمپلیکس",
           addressWalima: "نواب پور روڈ<br>فیضِ عام نرسری کے قریب<br>ملتان",
           verse: "دو دل، ایک وعدہ<br>زندگی کا آغاز<br>رحمت کی پناہ میں<br>دونوں یکجا",
-          mapShujabad: "شجاع آباد کا نقشہ",
+          mapDepart: "روانگی کا نقشہ",
           mapVenue: "مقام کا نقشہ",
           calendar: "کیلنڈر میں شامل کریں",
           titleHome: "یوسف اور عروج فاطمہ — شادی کا دعوت نامہ",
