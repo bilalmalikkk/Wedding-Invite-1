@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101614">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Wedding invitation for Engr. Yousaf Malik, son of Professor Malik Iqbal, and Urooj Fatima, daughter of Dr. Ramzan. Barat on Sunday 17 January 2027 at 1:00 in Shujabad. Walima on Thursday 21 January 2027 at 1:00 at Shan-e-Multan Event Complex, Multan.">
+  <meta name="description" content="Wedding invitation for Engr. Yousaf Malik, son of Professor Malik Iqbal, and Urooj Fatima, daughter of Dr. Ramzan. Barat on Sunday 17 January 2027 in Shujabad: Sehra bandi at 1:00 pm, departure at 2:00 pm. Walima lunch on Thursday 21 January 2027 at 2:00 pm at Shan-e-Multan Event Complex, Multan.">
   <title>Yousaf &amp; Urooj Fatima — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -682,6 +682,14 @@
       color: #4a433b;
     }
 
+    html:not(.is-ur) .cover-ur,
+    html:not(.is-ur) .cap-ur,
+    html:not(.is-ur) .bism,
+    html:not(.is-ur) .kicker-ur,
+    html:not(.is-ur) .who-ur {
+      display: none;
+    }
+
     .verse {
       max-width: 22ch;
       margin: 14px auto 0;
@@ -691,22 +699,6 @@
       font-size: 17px;
       line-height: 1.35;
       color: #3f382f;
-    }
-
-    .rsvp {
-      margin: 12px 0 0;
-      text-align: center;
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: #7a6140;
-    }
-
-    .rsvp a {
-      color: var(--ink);
-      letter-spacing: 0.06em;
-      text-decoration: none;
     }
 
     .when { margin-top: 4px; text-align: center; }
@@ -733,13 +725,21 @@
       font-size: 18px;
       color: #2a251f;
     }
-    .time {
-      margin: 8px 0 0;
-      font-size: 11px;
+    .schedule { margin: 10px 0 0; text-align: center; }
+    .schedule p {
+      margin: 5px 0 0;
+      font-size: 12px;
       font-weight: 500;
-      letter-spacing: 0.22em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      line-height: 1.45;
       color: #6f675e;
+    }
+    .schedule em {
+      display: block;
+      font-style: normal;
+      letter-spacing: 0.16em;
+      color: #7a6140;
     }
 
     .place { margin-top: 12px; text-align: center; }
@@ -857,10 +857,10 @@
     html.is-ur .verse,
     html.is-ur .dow,
     html.is-ur .month,
-    html.is-ur .time,
+    html.is-ur .schedule,
+    html.is-ur .schedule em,
     html.is-ur .venue-name,
-    html.is-ur .venue-address,
-    html.is-ur .rsvp {
+    html.is-ur .venue-address {
       font-family: "Noto Nastaliq Urdu", serif;
       letter-spacing: 0;
       text-transform: none;
@@ -914,9 +914,9 @@
     html.is-ur .verse { max-width: 16em; }
 
     html.is-ur .kicker,
-    html.is-ur .time,
+    html.is-ur .schedule,
+    html.is-ur .schedule em,
     html.is-ur .dow,
-    html.is-ur .rsvp,
     html.is-ur .month,
     html.is-ur .rank {
       font-size: 16px;
@@ -1054,7 +1054,7 @@
         <h1 data-i18n-html="hero">Yousaf <em>&amp;</em> Urooj&nbsp;Fatima</h1>
         <p class="cover-ur" lang="ur" dir="rtl" data-i18n="coverUr">یوسف ملک اور عروج فاطمہ</p>
         <p class="cover-when" data-i18n="coverWhen">January 2027</p>
-        <p class="hint" data-i18n="hint">Open a seal</p>
+        <p class="hint" data-i18n="hint">Tap to open</p>
       </header>
       <div class="pair">
         <button class="envelope" type="button" data-event="barat" aria-expanded="false" data-i18n-aria="ariaBarat" aria-label="Open the Barat invitation, Sunday 17 January, Shujabad">
@@ -1152,19 +1152,18 @@
                 <p class="dow" data-i18n="dowSun">Sunday</p>
                 <p class="num">17</p>
                 <p class="month" data-i18n="monthJan">January 2027</p>
-                <p class="time" data-i18n="time">1:00 in the afternoon</p>
+                <div class="schedule" data-i18n-html="scheduleBarat"><p><em>Sehra bandi</em> 1:00 pm</p><p><em>Departure of the Barat</em> 2:00 pm</p></div>
               </div>
               <div class="place">
                 <p class="venue-name" data-i18n="venueShujabad">Shujabad</p>
                 <p class="venue-address" data-i18n="hall">Hall to be confirmed</p>
               </div>
               <p class="verse" data-i18n-html="verse">Two hearts, one vow,<br>a life begun.<br>Kept in mercy,<br>held as one.</p>
-              <p class="rsvp" data-i18n-html="rsvp">RSVP <a href="tel:+923006326697">0300 6326697</a></p>
             </div>
           </div>
           <p class="card-links">
             <a href="https://www.google.com/maps/search/?api=1&amp;query=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="mapShujabad">Map of Shujabad</a>
-            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270117T130000/20270117T170000&amp;ctz=Asia%2FKarachi&amp;details=Barat%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Sunday%2017%20January%202027%20at%201%3A00%20in%20the%20afternoon.%20Hall%20in%20Shujabad%20to%20be%20confirmed.%20RSVP%200300%206326697&amp;location=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270117T130000/20270117T140000&amp;ctz=Asia%2FKarachi&amp;details=Barat%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Sunday%2017%20January%202027.%20Sehra%20bandi%20at%201%3A00%20pm.%20Departure%20of%20the%20Barat%20at%202%3A00%20pm.%20Hall%20in%20Shujabad%20to%20be%20confirmed.&amp;location=Shujabad%2C%20Punjab%2C%20Pakistan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
           </p>
         </article>
 
@@ -1195,7 +1194,7 @@
                 <p class="dow" data-i18n="dowThu">Thursday</p>
                 <p class="num">21</p>
                 <p class="month" data-i18n="monthJan">January 2027</p>
-                <p class="time" data-i18n="time">1:00 in the afternoon</p>
+                <div class="schedule" data-i18n-html="scheduleWalima"><p><em>Lunch</em> 2:00 pm</p></div>
               </div>
               <div class="place">
                 <p class="venue-name" data-i18n-html="venueWalima">Shan-e-Multan<br>Event Complex</p>
@@ -1206,12 +1205,11 @@
                 </p>
               </div>
               <p class="verse" data-i18n-html="verse">Two hearts, one vow,<br>a life begun.<br>Kept in mercy,<br>held as one.</p>
-              <p class="rsvp" data-i18n-html="rsvp">RSVP <a href="tel:+923006326697">0300 6326697</a></p>
             </div>
           </div>
           <p class="card-links">
             <a href="https://www.google.com/maps/search/?api=1&amp;query=Shan-e-Multan%20Event%20Complex%20Nawabpur%20Road%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="mapVenue">Map of the venue</a>
-            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Walima%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270121T130000/20270121T170000&amp;ctz=Asia%2FKarachi&amp;details=Walima%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Thursday%2021%20January%202027%20at%201%3A00%20in%20the%20afternoon.%20RSVP%200300%206326697&amp;location=Shan-e-Multan%20Event%20Complex%2C%20Nawabpur%20Road%2C%20near%20Faiz-e-Aam%20Nursery%2C%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Walima%20%E2%80%94%20Yousaf%20%26%20Urooj%20Fatima&amp;dates=20270121T140000/20270121T170000&amp;ctz=Asia%2FKarachi&amp;details=Walima%20lunch%20of%20Engr.%20Yousaf%20Malik%20and%20Urooj%20Fatima.%20Thursday%2021%20January%202027%20at%202%3A00%20pm.&amp;location=Shan-e-Multan%20Event%20Complex%2C%20Nawabpur%20Road%2C%20near%20Faiz-e-Aam%20Nursery%2C%20Multan" target="_blank" rel="noopener noreferrer" data-i18n="calendar">Add to calendar</a>
           </p>
         </article>
       </div>
@@ -1232,7 +1230,7 @@
           hero: "Yousaf <em>&amp;</em> Urooj&nbsp;Fatima",
           coverUr: "یوسف ملک اور عروج فاطمہ",
           coverWhen: "January 2027",
-          hint: "Open a seal",
+          hint: "Tap to open",
           letterBarat: "The Barat",
           letterWalima: "The Walima",
           letterNames: "Yousaf <i>&amp;</i> Urooj Fatima",
@@ -1265,13 +1263,13 @@
           dowSun: "Sunday",
           dowThu: "Thursday",
           monthJan: "January 2027",
-          time: "1:00 in the afternoon",
+          scheduleBarat: "<p><em>Sehra bandi</em> 1:00 pm</p><p><em>Departure of the Barat</em> 2:00 pm</p>",
+          scheduleWalima: "<p><em>Lunch</em> 2:00 pm</p>",
           venueShujabad: "Shujabad",
           hall: "Hall to be confirmed",
           venueWalima: "Shan-e-Multan<br>Event Complex",
           addressWalima: "Nawabpur Road<br>Near Faiz-e-Aam Nursery<br>Multan",
           verse: "Two hearts, one vow,<br>a life begun.<br>Kept in mercy,<br>held as one.",
-          rsvp: "RSVP <a dir=\"ltr\" href=\"tel:+923006326697\">0300 6326697</a>",
           mapShujabad: "Map of Shujabad",
           mapVenue: "Map of the venue",
           calendar: "Add to calendar",
@@ -1320,13 +1318,13 @@
           dowSun: "اتوار",
           dowThu: "جمعرات",
           monthJan: "جنوری 2027",
-          time: "دوپہر ایک بجے",
+          scheduleBarat: "<p><em>سہرا بندی</em> دوپہر ایک بجے</p><p><em>بارات کی روانگی</em> دوپہر دو بجے</p>",
+          scheduleWalima: "<p><em>لنچ</em> دوپہر دو بجے</p>",
           venueShujabad: "شجاع آباد",
           hall: "ہال کا اعلان بعد میں",
           venueWalima: "شانِ ملتان<br>ایونٹ کمپلیکس",
           addressWalima: "نواب پور روڈ<br>فیضِ عام نرسری کے قریب<br>ملتان",
           verse: "دو دل، ایک وعدہ<br>زندگی کا آغاز<br>رحمت کی پناہ میں<br>دونوں یکجا",
-          rsvp: "جواب دیں <a dir=\"ltr\" href=\"tel:+923006326697\">0300 6326697</a>",
           mapShujabad: "شجاع آباد کا نقشہ",
           mapVenue: "مقام کا نقشہ",
           calendar: "کیلنڈر میں شامل کریں",
